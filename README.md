@@ -1,2 +1,105 @@
-# provedores-ia-brasil
-Lista curada de provedores de modelos e APIs de Inteligência Artificial do Brasil (LLMs, voz, visão, inferência e pesos abertos em português).
+# Provedores de IA do Brasil 🇧🇷
+
+Lista curada de provedores de **modelos próprios** e **APIs de inferência de Inteligência Artificial** no Brasil, com foco em português brasileiro, conformidade com a LGPD, faturamento local e soberania de dados.
+
+> **Escopo:** apenas provedores de modelos (proprietários ou open-weights brasileiros) e APIs de inferência gerenciada no país. Ferramentas de aplicação final, consultorias e plataformas sem oferta de modelo/API ficam fora desta lista.
+
+## Tabela Comparativa
+
+| Provedor | Categoria | Modelos / APIs | Compatível OpenAI | Inferência no Brasil |
+| --- | --- | --- | :---: | :---: |
+| [Maritaca AI](https://www.maritaca.ai/) | LLM (API gerenciada) | S5, S5-nano, Sabiá-4, Sabiazinho-4 | ✓ | ✓ (`-br-sp`) |
+| [Magalu Cloud (MGC AI Hub)](https://magalu.cloud/) | Inferência / MaaS | Qwen, DeepSeek, GLM, Gemma, Sabiazinho | ✓ | ✓ |
+| [WideLabs](https://widelabs.com.br/) | LLM, Voz e Visão | Amazônia IA (Golia), Guara (STT), Harpia (Visão/Docs) | — | ✓ |
+| [SoberanIA](https://soberania.ai/) | LLM (Setor Público) | Ecossistema SoberanIA (texto e áudio) | — | ✓ |
+| [Semantix](https://semantix.ai/) | LLM especializado | Lloro (SQL e dados em português) | — | ✓ |
+| [Tucano (`TucanoBR`)](https://huggingface.co/TucanoBR) | LLM Open-Weights | Tucano / Tucano 2 (0.5B a ~4B) | Via vLLM/SGLang | Self-hosted |
+| [Bode (`recogna-nlp`)](https://huggingface.co/recogna-nlp) | LLM Open-Weights | Família Bode (Llama ajustado para PT-BR) | Via vLLM/SGLang | Self-hosted |
+| [TeenyTinyLlama](https://huggingface.co/nicholasKluge) | LLM Open-Weights | Modelos compactos (~460M) pré-treinados em PT-BR | Via vLLM/SGLang | Self-hosted |
+| [Cabrita](https://arxiv.org/abs/2308.11878) | LLM Open-Weights | OpenLLaMA adaptado com tokenizer PT-BR | Via vLLM/SGLang | Self-hosted |
+
+---
+
+## Preços de Referência das APIs (por 1M de tokens)
+
+Valores em **Reais (R$)** verificados em **dezembro/2026**. Consulte sempre a documentação oficial do provedor antes de estimar produção.
+
+### Maritaca AI
+
+| Modelo | Entrada (1M) | Saída (1M) | Entrada em Cache (1M) | Observações |
+| --- | ---: | ---: | ---: | --- |
+| **S5** | R$ 0,50 | R$ 2,50 | R$ 0,05 | Modelo principal (contexto de 1M tokens, raciocínio ajustável) |
+| **S5-br-sp** | R$ 0,65 | R$ 3,25 | — | Inferência 100% em São Paulo (+30% sobre o S5 padrão) |
+| **S5-nano** | R$ 0,10 | R$ 0,60 | R$ 0,01 | Versão compacta (open-weights) para alto volume |
+| **Sabiá-4** | R$ 5,00 | R$ 20,00 | R$ 1,25 | Geração anterior, uso geral |
+| **Sabiá-4 Thinking** | R$ 5,00 | R$ 40,00 | R$ 1,25 | Geração anterior, raciocínio avançado |
+| **Sabiazinho-4** | R$ 1,00 | R$ 4,00 | R$ 0,25 | Geração anterior, compacto |
+
+- **Descontos adicionais:** *Prompt caching* automático (90% na família S5, 75% na família Sabiá-4), 30% fora de pico (22h–6h BRT) e 50% em *Batch API* / *Flex Tier*.
+
+### Magalu Cloud (MGC AI Hub)
+
+| Modelo (exemplos do catálogo) | Entrada (1M) | Saída (1M) | Observações |
+| --- | ---: | ---: | --- |
+| **Qwen 3 Embedding 8B** | R$ 0,05 | — | Embeddings / RAG |
+| **Qwen 3.5 9B** | R$ 0,41 | R$ 0,67 | Modelo compacto |
+| **Qwen 3.6 35B-A3B (MoE)** | a partir de R$ 0,46 | — | Mixture of Experts |
+| **Qwen 3 8B** | R$ 0,51 | R$ 0,62 | Uso geral |
+| **DeepSeek-V4.1-Flash** | a partir de R$ 1,19 | — | Fora de pico (cache de entrada ~R$ 0,12) |
+
+- **Observação:** o catálogo completo e atualizado (incluindo *Sabiazinho*, *GLM*, *Gemma* e modelos de áudio como *Whisper Large V3* cobrado por segundo) fica disponível no console da Magalu Cloud. Alguns modelos possuem tarifas diferentes em horário de pico e fora de pico.
+
+### Demais provedores comerciais
+- **WideLabs (Amazônia IA, Guara, Harpia):** sob consulta (contratos corporativos e setor público).
+- **SoberanIA:** sob consulta (órgãos públicos).
+- **Semantix (Lloro):** sob consulta (corporativo).
+
+---
+
+## APIs Gerenciadas de Modelos (LLMs e Inferência)
+
+### [Maritaca AI](https://www.maritaca.ai/)
+Empresa brasileira sediada em Campinas (SP), referência em LLMs treinados e alinhados para o português brasileiro e o contexto cultural e jurídico do país.
+- **Modelos:** Família **S5** (*S5*, *S5-br-sp*, *S5-nano*) e geração anterior **Sabiá-4** (*Sabiá-4*, *Sabiá-4 Thinking*, *Sabiazinho-4*).
+- **Integração:** API compatível com o SDK da OpenAI (basta apontar `base_url` e chave).
+- **Diferenciais:** Opções com inferência 100% em São Paulo (`-br-sp`), janelas de contexto de até 1M tokens, busca na web acoplada e alto desempenho em benchmarks locais (OAB, ENEM).
+
+### [Magalu Cloud — MGC AI Hub](https://magalu.cloud/)
+Plataforma *Model as a Service* (MaaS) da nuvem brasileira do Magazine Luiza, focada em inferência gerenciada com faturamento em reais (BRL) e soberania de dados.
+- **Modelos:** Catálogo multi-modelo incluindo **Qwen**, **DeepSeek**, **GLM**, **Gemma** e **Sabiazinho** (Maritaca AI).
+- **Integração:** API compatível com o padrão OpenAI (`https://api.inferencia.llm.mglu.io/v1`).
+- **Diferenciais:** Cobrança em BRL, política de retenção zero de dados de requisições e menor latência local.
+
+### [WideLabs (Amazônia IA)](https://widelabs.com.br/)
+Startup brasileira sediada em Porto Alegre com foco em IA generativa corporativa e governamental treinada para a língua, cultura e legislação brasileira.
+- **Modelos / APIs:**
+  - **Amazônia IA / Golia:** modelo de linguagem corporativo.
+  - **Guara:** API de transcrição de áudio (*Speech-to-Text*) calibrada para sotaques e regionalismos brasileiros.
+  - **Harpia:** API de visão computacional voltada a gráficos, raciocínio visual e documentos estruturados.
+- **Diferenciais:** Infraestrutura em data centers no Brasil com foco em segurança corporativa e setor público.
+
+### [SoberanIA](https://soberania.ai/)
+Ecossistema de modelos de linguagem voltado à gestão pública e órgãos governamentais brasileiros.
+- **Modelos / APIs:** LLM nacional com raciocínio em português e transcrição de áudio, calibrado com datasets licenciados da administração pública (incluindo documentos do SEI).
+- **Diferenciais:** Foco em processos administrativos, conformidade legal e soberania digital no setor público.
+
+### [Semantix — Lloro](https://semantix.ai/)
+Modelo de linguagem desenvolvido pela brasileira Semantix para tarefas analíticas e de dados em português.
+- **Foco:** Geração de consultas SQL e análise integrada a bancos de dados corporativos.
+
+---
+
+## Modelos Brasileiros Open-Weights (Self-Hosted)
+
+Modelos treinados ou ajustados por pesquisadores e grupos brasileiros, disponíveis para hospedagem própria via servidores compatíveis com OpenAI (como **vLLM**, **SGLang** ou **Ollama**).
+
+- **[Tucano (`TucanoBR`)](https://huggingface.co/TucanoBR)** — Família de modelos nativamente pré-treinados em português (*GigaVerbo*), de 0.5B a ~4B parâmetros, sob licença **Apache 2.0**.
+- **[Bode (`recogna-nlp`)](https://huggingface.co/recogna-nlp)** — Família de LLMs ajustados para seguir instruções em português pelo grupo Recogna (Unesp).
+- **[TeenyTinyLlama (`nicholasKluge`)](https://huggingface.co/nicholasKluge)** — Modelos compactos (~460M parâmetros) pré-treinados em português para pesquisa e ambientes de baixo recurso.
+- **[Cabrita](https://arxiv.org/abs/2308.11878)** — Pioneiro no ajuste de modelos abertos para português com adaptação de *tokenizer*.
+
+---
+
+## Como Contribuir
+
+Encontrou um provedor brasileiro de modelos ou API de inferência que não está na lista, ou algum dado/preço mudou? Abra uma issue ou envie um Pull Request seguindo o [guia de contribuição](CONTRIBUTING.md).
