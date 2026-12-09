@@ -4,6 +4,16 @@ Lista curada de provedores de **modelos próprios** e **APIs de inferência de I
 
 > **Escopo:** apenas provedores de modelos (proprietários ou open-weights brasileiros) e APIs de inferência gerenciada no país. Ferramentas de aplicação final, consultorias e plataformas sem oferta de modelo/API ficam fora desta lista.
 
+## Navegação
+
+- [Tabela Comparativa](#tabela-comparativa)
+- [Preços de Referência das APIs](#preços-de-referência-das-apis-por-1m-de-tokens)
+- [APIs Gerenciadas de Modelos](#apis-gerenciadas-de-modelos-llms-e-inferência)
+- [Modelos Brasileiros Open-Weights](#modelos-brasileiros-open-weights-self-hosted)
+- [Modelos de Decisão](#modelos-de-decisão-decision-models)
+- [Agregadores e Gateways de API no Brasil](#agregadores-e-gateways-de-api-no-brasil)
+- [Como Contribuir](#como-contribuir)
+
 ## Tabela Comparativa
 
 | Provedor | Categoria | Modelos / APIs | Compatível OpenAI | Inferência no Brasil |
