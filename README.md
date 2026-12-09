@@ -17,6 +17,8 @@ Lista curada de provedores de **modelos próprios** e **APIs de inferência de I
 | [Bode (`recogna-nlp`)](https://huggingface.co/recogna-nlp) | LLM Open-Weights | Família Bode (Llama ajustado para PT-BR) | Via vLLM/SGLang | Self-hosted |
 | [TeenyTinyLlama](https://huggingface.co/nicholasKluge) | LLM Open-Weights | Modelos compactos (~460M) pré-treinados em PT-BR | Via vLLM/SGLang | Self-hosted |
 | [Cabrita](https://arxiv.org/abs/2308.11878) | LLM Open-Weights | OpenLLaMA adaptado com tokenizer PT-BR | Via vLLM/SGLang | Self-hosted |
+| [Supersonic Labs](https://supersoniclabs.ai/) | Modelo de Decisão | Família Julia (Julia 1, Julia 1.5, Julia 2) | — (Decision API / local) | Local / Open-weights |
+| [Martelo-1](https://huggingface.co/fabriciocarraro/Martelo-1) | Modelo de Decisão | Martelo-1 (~4,2B, base `maritaca-ai/S5-nano`) | — (Decisions API / local) | Self-hosted |
 
 ---
 
@@ -97,6 +99,25 @@ Modelos treinados ou ajustados por pesquisadores e grupos brasileiros, disponív
 - **[Bode (`recogna-nlp`)](https://huggingface.co/recogna-nlp)** — Família de LLMs ajustados para seguir instruções em português pelo grupo Recogna (Unesp).
 - **[TeenyTinyLlama (`nicholasKluge`)](https://huggingface.co/nicholasKluge)** — Modelos compactos (~460M parâmetros) pré-treinados em português para pesquisa e ambientes de baixo recurso.
 - **[Cabrita](https://arxiv.org/abs/2308.11878)** — Pioneiro no ajuste de modelos abertos para português com adaptação de *tokenizer*.
+
+---
+
+## Modelos de Decisão (Decision Models)
+
+Modelos especializados em **tomada de decisão estruturada** (classificação, roteamento, guardrails, múltipla escolha, sim/não e pontuação), retornando probabilidades calibradas em vez de gerar texto livre.
+
+### [Supersonic Labs](https://supersoniclabs.ai/)
+Laboratório brasileiro focado em modelos compactos de decisão.
+- **Modelos:**
+  - **Julia 1:** 144,3M parâmetros (~550 MB), baseado em `mmBERT-small`, sob licença **Apache 2.0** (roda em CPU comum ou navegador via WebGPU).
+  - **Julia 1.5:** decisões textuais compactas.
+  - **Julia 2 (e versões Flash/Nano):** suporte multimodal (texto, imagem e áudio).
+- **Uso típico:** roteamento de fluxos, classificação, pontuação ordenada e decisões booleanas com baixa latência.
+
+### [Martelo-1 (`fabriciocarraro/Martelo-1`)](https://huggingface.co/fabriciocarraro/Martelo-1)
+Modelo brasileiro de código aberto para decisões em português do Brasil, desenvolvido por Fabrício Carraro a partir do `maritaca-ai/S5-nano`.
+- **Especificações:** ~4,2B parâmetros, compatível com o padrão *Decisions API* (perguntas tipadas de múltipla escolha, predicado sim/não e escala de score, com probabilidade calibrada e flag `decided`).
+- **Uso típico:** triagem, filtragem em RAG, roteamento e guardrails de agentes em PT-BR.
 
 ---
 
