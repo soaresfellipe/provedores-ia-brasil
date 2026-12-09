@@ -7,8 +7,9 @@ Contribuições são muito bem-vindas! Este repositório mantém uma lista curad
 Para entrar na lista, o provedor ou projeto precisa atender a pelo menos um destes critérios:
 1. **API de inferência no Brasil:** oferece modelos via API com operação, faturamento ou infraestrutura voltada ao mercado brasileiro.
 2. **Modelo brasileiro:** desenvolve ou treina modelos próprios (proprietários ou *open-weights*) focados em português brasileiro ou contexto nacional.
+3. **Agregador ou gateway brasileiro:** plataforma operada no Brasil com API unificada e pagamento/faturamento local para modelos de terceiros (entra na seção dedicada *Agregadores e Gateways de API no Brasil*, sinalizando que não há modelo nem inferência local).
 
-**Fora do escopo:** wrappers simples sem modelo ou inferência própria, agências, consultorias e produtos finais que não expõem API/modelo.
+**Fora do escopo:** agências, consultorias e produtos finais que não expõem API de modelos para desenvolvedores.
 
 ## Como sugerir ou adicionar
 

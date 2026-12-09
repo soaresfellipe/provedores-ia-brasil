@@ -100,6 +100,22 @@ Modelos treinados ou ajustados por pesquisadores e grupos brasileiros, disponív
 
 ---
 
+## Agregadores e Gateways de API no Brasil
+
+Plataformas brasileiras que não treinam modelos nem hospedam inferência própria no país, mas oferecem **API unificada**, **recarga/faturamento em reais (R$)** e roteamento para provedores globais.
+
+| Plataforma | Provedores Roteados | Compatível OpenAI / Anthropic | Inferência no Brasil | Faturamento |
+| --- | --- | :---: | :---: | --- |
+| [quebragalho.dev](https://www.quebragalho.dev/) | OpenAI, Anthropic, DeepSeek, Qwen, Kimi, Zhipu (GLM), Grok (~30 modelos) | ✓ | — | Créditos em R$ (a partir de R$ 25) |
+
+### [quebragalho.dev](https://www.quebragalho.dev/)
+Agregador brasileiro de APIs de IA voltado para desenvolvedores, com compra em volume e repasse de desconto sobre os preços oficiais (sem assinatura fixa).
+- **Modelos:** catálogo com cerca de 30 modelos de terceiros (OpenAI, Anthropic, DeepSeek, Qwen, Kimi, GLM, Grok), com preços em dólar convertidos no saldo pré-pago.
+- **Integração:** chave única compatível com os padrões OpenAI e Anthropic.
+- **Observação:** não possui modelos próprios nem inferência em solo brasileiro; atua como gateway/revendedor com pagamento local.
+
+---
+
 ## Como Contribuir
 
 Encontrou um provedor brasileiro de modelos ou API de inferência que não está na lista, ou algum dado/preço mudou? Abra uma issue ou envie um Pull Request seguindo o [guia de contribuição](CONTRIBUTING.md).
