@@ -145,12 +145,19 @@ Plataformas brasileiras que não treinam modelos nem hospedam inferência própr
 | Plataforma | Provedores Roteados | Compatível OpenAI / Anthropic | Inferência no Brasil | Faturamento |
 | --- | --- | :---: | :---: | --- |
 | [quebragalho.dev](https://www.quebragalho.dev/) | OpenAI, Anthropic, DeepSeek, Qwen, Kimi, Zhipu (GLM), Grok (~30 modelos) | ✓ | — | Créditos em R$ (a partir de R$ 25) |
+| [NotHoly](https://notholy.com/) | Kimi, GLM, DeepSeek e Qwen (versões abliterated) | ✓ | — | Créditos em USD; pagamento no Brasil em R$ via Pix, cartão ou cripto |
 
 ### [quebragalho.dev](https://www.quebragalho.dev/)
 Agregador brasileiro de APIs de IA voltado para desenvolvedores, com compra em volume e repasse de desconto sobre os preços oficiais (sem assinatura fixa).
 - **Modelos:** catálogo com cerca de 30 modelos de terceiros (OpenAI, Anthropic, DeepSeek, Qwen, Kimi, GLM, Grok), com preços em dólar convertidos no saldo pré-pago.
 - **Integração:** chave única compatível com os padrões OpenAI e Anthropic.
 - **Observação:** não possui modelos próprios nem inferência em solo brasileiro; atua como gateway/revendedor com pagamento local.
+
+### [NotHoly](https://notholy.com/)
+Gateway brasileiro operado pela Mcad Digital Soluções Ltda (CNPJ 59.611.478/0001-09, Palhoça, SC), focado em versões *abliterated* de modelos abertos de terceiros.
+- **Modelos:** versões abliterated de Kimi K3.1 Pro, GLM 5.3 e 5.3 Flash, DeepSeek V4.1 Flash 1214 e Qwen4 35B, comercializadas com nomes próprios (Wraith, Specter, Pulse Flash, Vector Flash 1214 e Shade).
+- **Integração:** API compatível com os padrões OpenAI e Anthropic, além de chat, CLI, extensão de VS Code e servidores MCP.
+- **Pagamento e infraestrutura:** créditos pré-pagos em USD, com pagamento no Brasil em reais (Pix, cartão ou cripto, recarga mínima de US$ 5); não treina modelos próprios nem hospeda inferência no país, encaminhando as requisições a parceiros de data center no exterior com retenção zero declarada.
 
 ---
 
