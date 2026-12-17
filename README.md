@@ -23,6 +23,7 @@ Lista curada de provedores de **modelos próprios** e **APIs de inferência de I
 | [WideLabs](https://widelabs.com.br/) | LLM, Voz e Visão | Amazônia IA (Golia), Guara (STT), Harpia (Visão/Docs) | — | ✓ |
 | [SoberanIA](https://soberania.ai/) | LLM (Setor Público) | Ecossistema SoberanIA (texto e áudio) | — | ✓ |
 | [Semantix](https://semantix.ai/) | LLM especializado | Lloro (SQL e dados em português) | — | ✓ |
+| [Callisto (Fobos)](https://callistolabs.com.br/fobos) | LLM (em desenvolvimento / acesso antecipado) | Fobos / Fobos Air (MoE 15,6B, 8,6B ativos) | — | — |
 | [Tucano (`TucanoBR`)](https://huggingface.co/TucanoBR) | LLM Open-Weights | Tucano / Tucano 2 (0.5B a ~4B) | Via vLLM/SGLang | Self-hosted |
 | [Bode (`recogna-nlp`)](https://huggingface.co/recogna-nlp) | LLM Open-Weights | Família Bode (Llama ajustado para PT-BR) | Via vLLM/SGLang | Self-hosted |
 | [TeenyTinyLlama](https://huggingface.co/nicholasKluge) | LLM Open-Weights | Modelos compactos (~460M) pré-treinados em PT-BR | Via vLLM/SGLang | Self-hosted |
@@ -98,6 +99,12 @@ Ecossistema de modelos de linguagem voltado à gestão pública e órgãos gover
 ### [Semantix — Lloro](https://semantix.ai/)
 Modelo de linguagem desenvolvido pela brasileira Semantix para tarefas analíticas e de dados em português.
 - **Foco:** Geração de consultas SQL e análise integrada a bancos de dados corporativos.
+
+### [Callisto — Fobos](https://callistolabs.com.br/fobos)
+Laboratório brasileiro de inteligência artificial que desenvolve o Fobos, modelo de linguagem próprio focado em português do Brasil.
+- **Modelos:** **Fobos**, em pós-treinamento (apresentado em novembro de 2026); a geração **Fobos Air** é um MoE de 15,6B parâmetros (8,6B ativos por token), com cinco especialistas (geral, código frontend, código backend, código em geral e português e cultura) e tokenizer próprio focado em PT-BR.
+- **Acesso:** ainda não disponível publicamente; chega primeiro em acesso antecipado no chat do Callisto e via API, sem data pública nem preços divulgados.
+- **Diferenciais:** treinado no Brasil com dados e avaliações focados em português do Brasil; o laboratório publica artigos com etapas de treino e benchmarks (ex.: 74% no MMLU sem raciocínio no Modelo Inicial 1, denso de 3,6B).
 
 ---
 
